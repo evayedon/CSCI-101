@@ -1,0 +1,3 @@
+C:/Users/Evans Ayensu Donkor/CLionProjects/M01a Ch9 Ex4 Restaurant order single item Ex5 starter/cmake-build-debug/CMakeFiles/M01a_Ch9_Ex4_resturant_order_single_item_Ex5_starter.dir
+C:/Users/Evans Ayensu Donkor/CLionProjects/M01a Ch9 Ex4 Restaurant order single item Ex5 starter/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Evans Ayensu Donkor/CLionProjects/M01a Ch9 Ex4 Restaurant order single item Ex5 starter/cmake-build-debug/CMakeFiles/rebuild_cache.dir

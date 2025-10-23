@@ -1,0 +1,5 @@
+# ninja log v6
+4	396	7525610777291931	CMakeFiles/static_str_to_upper_dynamic.dir/main.cpp.obj	b543436ee7f047c2
+398	494	7525610781219831	static_str_to_upper_dynamic.exe	75a4addadc646626
+19	402	7525615493222198	CMakeFiles/static_str_to_upper_dynamic.dir/main.cpp.obj	b543436ee7f047c2
+403	473	7525615497060446	static_str_to_upper_dynamic.exe	75a4addadc646626

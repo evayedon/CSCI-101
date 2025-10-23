@@ -1,0 +1,60 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.30"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Day_13_hands_on_GCD_Recursion_",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "Day_13_hands_on_GCD_Recursion_::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Day_13_hands_on_GCD_Recursion_-Debug-1875e35cf52f54d9f435.json",
+					"name" : "Day_13_hands_on_GCD_Recursion_",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/Evans Ayensu Donkor/CLionProjects/Day 13 hands on GCD Recursion/cmake-build-debug",
+		"source" : "C:/Users/Evans Ayensu Donkor/CLionProjects/Day 13 hands on GCD Recursion"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

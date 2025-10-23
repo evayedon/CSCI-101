@@ -1,0 +1,60 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.29"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "M04a_Ch13_Example13_5_binaryOpr_Day7",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "M04a_Ch13_Example13_5_binaryOpr_Day7::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-M04a_Ch13_Example13_5_binaryOpr_Day7-Debug-de730f7f2f9d23baba39.json",
+					"name" : "M04a_Ch13_Example13_5_binaryOpr_Day7",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/Evans Ayensu Donkor/CLionProjects/M04a Ch13_Example13-5_binaryOpr Day7 complete/cmake-build-debug",
+		"source" : "C:/Users/Evans Ayensu Donkor/CLionProjects/M04a Ch13_Example13-5_binaryOpr Day7 complete"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

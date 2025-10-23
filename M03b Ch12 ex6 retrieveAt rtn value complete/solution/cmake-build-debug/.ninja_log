@@ -1,0 +1,8 @@
+# ninja log v6
+3	337	7527401458198768	CMakeFiles/solution.dir/arrayListTypeImp.cpp.obj	bc4121d244d525e1
+12	340	7527401458278555	CMakeFiles/solution.dir/unorderedArrayListTypeImp.cpp.obj	6d8cbd44ab7a43d5
+8	346	7527401458244651	CMakeFiles/solution.dir/main.cpp.obj	c288b5071634b992
+12	273	7527401718859885	CMakeFiles/solution.dir/main.cpp.obj	c288b5071634b992
+273	344	7527401721472284	solution.exe	6ec94728689f3cbe
+7	281	7527402973980857	CMakeFiles/solution.dir/arrayListTypeImp.cpp.obj	bc4121d244d525e1
+281	353	7527402976719043	solution.exe	6ec94728689f3cbe

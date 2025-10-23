@@ -1,0 +1,60 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.29"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "M06a_ch4_Ex_8_two_integers_and_operation_ch14_ex2",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "M06a_ch4_Ex_8_two_integers_and_operation_ch14_ex2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-M06a_ch4_Ex_8_two_integers_and_operation_ch14_ex2-Debug-9a560cdb9317481de785.json",
+					"name" : "M06a_ch4_Ex_8_two_integers_and_operation_ch14_ex2",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/Evans Ayensu Donkor/CLionProjects/M06a Day 10 validate two integers and operation ch14 ex2/cmake-build-debug",
+		"source" : "C:/Users/Evans Ayensu Donkor/CLionProjects/M06a Day 10 validate two integers and operation ch14 ex2"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

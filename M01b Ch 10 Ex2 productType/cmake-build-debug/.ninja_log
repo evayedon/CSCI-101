@@ -1,0 +1,19 @@
+# ninja log v6
+35	551	7517829958531317	CMakeFiles/student.dir/main.cpp.obj	7433eaefd3f1be2d
+48	570	7517829958641338	CMakeFiles/student.dir/productTypeImp.cpp.obj	7a0303e5e0a6dc99
+571	770	7517829963871115	student.exe	d5e820db0bed9d33
+11	294	7518410784501729	CMakeFiles/student.dir/main.cpp.obj	4388a6964bca316
+15	337	7518410784541728	CMakeFiles/student.dir/productTypeImp.cpp.obj	c1be4e9936126c
+337	411	7518410787765022	student.exe	d5e820db0bed9d33
+20	309	7518414381422306	CMakeFiles/student.dir/main.cpp.obj	4388a6964bca316
+310	383	7518414384317060	student.exe	d5e820db0bed9d33
+15	284	7518415414398183	CMakeFiles/student.dir/main.cpp.obj	4388a6964bca316
+289	360	7518415417142987	student.exe	d5e820db0bed9d33
+15	283	7518416989527398	CMakeFiles/student.dir/main.cpp.obj	4388a6964bca316
+283	355	7518416992198677	student.exe	d5e820db0bed9d33
+15	346	7518418577403751	CMakeFiles/student.dir/productTypeImp.cpp.obj	c1be4e9936126c
+347	420	7518418580721295	student.exe	d5e820db0bed9d33
+17	297	7518419773429875	CMakeFiles/student.dir/main.cpp.obj	4388a6964bca316
+298	370	7518419776223691	student.exe	d5e820db0bed9d33
+18	291	7518420218623896	CMakeFiles/student.dir/main.cpp.obj	4388a6964bca316
+292	364	7518420221361970	student.exe	d5e820db0bed9d33

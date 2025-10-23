@@ -1,0 +1,3 @@
+C:/Users/Evans Ayensu Donkor/CLionProjects/M06a Day 10 validate two integers and operation ch14 ex2/cmake-build-debug/CMakeFiles/M06a_ch4_Ex_8_two_integers_and_operation_ch14_ex2.dir
+C:/Users/Evans Ayensu Donkor/CLionProjects/M06a Day 10 validate two integers and operation ch14 ex2/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Evans Ayensu Donkor/CLionProjects/M06a Day 10 validate two integers and operation ch14 ex2/cmake-build-debug/CMakeFiles/rebuild_cache.dir

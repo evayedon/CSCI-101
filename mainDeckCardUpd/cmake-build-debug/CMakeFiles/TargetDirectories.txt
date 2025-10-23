@@ -1,0 +1,3 @@
+C:/Users/Evans Ayensu Donkor/CLionProjects/mainDeckCardUpd/cmake-build-debug/CMakeFiles/mainDeckCardUpd.dir
+C:/Users/Evans Ayensu Donkor/CLionProjects/mainDeckCardUpd/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Evans Ayensu Donkor/CLionProjects/mainDeckCardUpd/cmake-build-debug/CMakeFiles/rebuild_cache.dir

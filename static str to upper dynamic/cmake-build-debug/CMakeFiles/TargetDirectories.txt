@@ -1,0 +1,3 @@
+C:/Users/Evans Ayensu Donkor/CLionProjects/static str to upper dynamic/cmake-build-debug/CMakeFiles/static_str_to_upper_dynamic.dir
+C:/Users/Evans Ayensu Donkor/CLionProjects/static str to upper dynamic/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Evans Ayensu Donkor/CLionProjects/static str to upper dynamic/cmake-build-debug/CMakeFiles/rebuild_cache.dir

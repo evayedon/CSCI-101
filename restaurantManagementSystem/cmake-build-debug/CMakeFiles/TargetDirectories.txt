@@ -1,0 +1,3 @@
+C:/Users/Evans Ayensu Donkor/CLionProjects/New folder/cmake-build-debug/CMakeFiles/New_folder.dir
+C:/Users/Evans Ayensu Donkor/CLionProjects/New folder/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Evans Ayensu Donkor/CLionProjects/New folder/cmake-build-debug/CMakeFiles/rebuild_cache.dir

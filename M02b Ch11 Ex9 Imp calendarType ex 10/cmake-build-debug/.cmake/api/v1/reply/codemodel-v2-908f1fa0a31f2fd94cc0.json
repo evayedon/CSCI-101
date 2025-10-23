@@ -1,0 +1,60 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.29"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "M02b_Ch11_Ex9_Imp_calendarType_ex_10",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "M02b_Ch11_Ex9_Imp_calendarType_ex_10::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-M02b_Ch11_Ex9_Imp_calendarType_ex_10-Debug-163f6e2a26da79eb6629.json",
+					"name" : "M02b_Ch11_Ex9_Imp_calendarType_ex_10",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/Evans Ayensu Donkor/CLionProjects/M02b Ch11 Ex9 Imp calendarType ex 10/cmake-build-debug",
+		"source" : "C:/Users/Evans Ayensu Donkor/CLionProjects/M02b Ch11 Ex9 Imp calendarType ex 10"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

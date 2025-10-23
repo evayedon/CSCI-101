@@ -1,0 +1,3 @@
+C:/Users/Evans Ayensu Donkor/CLionProjects/M04a Ch13 Ex2 Modify rectangleType exercise 1 to make overload operators non-members of class/cmake-build-debug/CMakeFiles/M04a_Ch13_Ex1_rectangleType_oper_overload_Day_7.dir
+C:/Users/Evans Ayensu Donkor/CLionProjects/M04a Ch13 Ex2 Modify rectangleType exercise 1 to make overload operators non-members of class/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Evans Ayensu Donkor/CLionProjects/M04a Ch13 Ex2 Modify rectangleType exercise 1 to make overload operators non-members of class/cmake-build-debug/CMakeFiles/rebuild_cache.dir

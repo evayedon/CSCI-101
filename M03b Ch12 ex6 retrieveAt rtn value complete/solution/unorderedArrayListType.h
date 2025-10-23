@@ -1,0 +1,22 @@
+/* Reference Malik Chapter 12   p881-885 
+     J Treacy CSCI 201 Fall 2024 */
+#ifndef H_unorderedArrayListType
+#define H_unorderedArrayListType
+
+#include "arrayListType.h" 
+  
+class unorderedArrayListType: public arrayListType
+{
+public:
+    void insertAt(int location, int insertItem);
+    void insertEnd(int insertItem);
+    void replaceAt(int location, int repItem);
+    int seqSearch(int searchItem) const; 
+    void remove(int removeItem);
+
+    unorderedArrayListType(int size = 100);
+      //Constructor
+}; 
+
+
+#endif

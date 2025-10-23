@@ -1,0 +1,6 @@
+Enter the first number: 8
+Enter the second number: 5
+Using recursion...
+The GCD of 8 and 5 = 1
+Using non-recursion...
+The GCD of 8 and 5 = 1
